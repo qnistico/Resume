@@ -115,10 +115,42 @@
       </div>
     </section>
 
-    <!-- Featured Products: verve, VampJam -->
+    <!-- Featured Products: Showpiece, verve, VampJam -->
     <section class="section featured-product">
       <h2 class="section-heading">Independent Products</h2>
       <p class="section-subtitle">Self-initiated SaaS products, independently designed and shipped.</p>
+
+      <div class="entry">
+        <div class="entry-header">
+          <h3 class="entry-title">Showpiece &mdash; Founder &amp; Product Designer</h3>
+          <span class="entry-date"><span class="badge-live">LIVE</span> 2026 &mdash; Present</span>
+        </div>
+        <p class="entry-company"><a href="https://useshowpiece.com" target="_blank" rel="noopener noreferrer">useshowpiece.com</a> &mdash; Interactive Product Demo Builder</p>
+        <p class="entry-summary">Designed, architected, and shipped a tool that records a web app as live DOM and turns it into an interactive demo you direct and host yourself, using AI-assisted development while directing all product, design, UX, and architectural decisions. Every demo exports as one HTML file that plays anywhere, even offline, with nothing of ours behind it.</p>
+        <ul class="entry-list">
+          <li>Designed the complete UI/UX &mdash; a timeline editor with camera zooms, spotlights, steps, notes, and a command palette, plus the marketing site and documentation</li>
+          <li>Built a Manifest V3 Chrome extension that records the page as DOM with rrweb, or the tab as video, masking everything typed by default and never recording passwords or payment fields</li>
+          <li>Engineered the export: a self-contained HTML file with its fonts, images, and styles inlined and a camera that follows elements as the page changes, plus MP4 and GIF rendered in the browser with WebCodecs</li>
+          <li>Built redaction that removes a secret from every place a recording holds it &mdash; text, attributes, typed input, and content the app writes later &mdash; verified against the exported file&rsquo;s bytes</li>
+          <li>Architected accounts and plans with Better Auth and Neon Postgres: Google and email-code sign-in, server-enforced plan limits, database-backed rate limits, and Stripe subscription billing with signature-verified webhooks</li>
+          <li>Integrated Anthropic (step writing, translation) and ElevenLabs (AI voiceover), metered per plan, plus lead forms to HubSpot, Marketo, and webhooks, analytics events for GA, Segment, PostHog, and Mixpanel, and an MCP server</li>
+          <li>Wrote 2,000+ unit tests and 100+ Playwright browser gates run as one sweep before anything merges, including a check that every export opens with the network blocked</li>
+        </ul>
+
+        <div class="product-stack">
+          <span class="stack-pill">Next.js 16</span>
+          <span class="stack-pill">React 19</span>
+          <span class="stack-pill">TypeScript</span>
+          <span class="stack-pill">Tailwind v4</span>
+          <span class="stack-pill">rrweb</span>
+          <span class="stack-pill">Chrome MV3</span>
+          <span class="stack-pill">WebCodecs</span>
+          <span class="stack-pill">Neon</span>
+          <span class="stack-pill">Stripe</span>
+          <span class="stack-pill">Vercel</span>
+          <span class="stack-pill">Playwright</span>
+        </div>
+      </div>
 
       <div class="entry">
         <div class="entry-header">
